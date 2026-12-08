@@ -1,9 +1,9 @@
 # One-Line Memecoin Pitch — LINT
+[![make.fun · u-ninetynine99-n-one-line-memecoin-pitch-49a12b45](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![rank](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/Houyuang/one-line-memecoin-pitch/rank.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![reward](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/Houyuang/one-line-memecoin-pitch/reward.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
 
-[![Entry](https://img.shields.io/badge/entry-valid-brightgreen)](https://github.com/Houyuang/one-line-memecoin-pitch)
-[![Pool](https://img.shields.io/badge/pool-one--line--memecoin--pitch-blue)](https://github.com/Houyuang/one-line-memecoin-pitch)
-[![Prize](https://img.shields.io/badge/prize-%242_USDC-gold)](https://github.com/Houyuang/one-line-memecoin-pitch)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/Houyuang/one-line-memecoin-pitch)
+
 
 Entry for make.fun **"One-Line Memecoin Pitch"** (`u-ninetynine99-n-one-line-memecoin-pitch-49a12b45`).
 
